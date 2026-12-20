@@ -1,0 +1,13 @@
+DeskTalkie Droid
+Copyright (C) 2026 Sonny Supilanas
+
+DeskTalkie Droid — Third-Party Notices
+
+This project incorporates the following third-party software:
+
+linphone-sdk (org.linphone.no-video:linphone-sdk-android, version 5.5.49)
+  Copyright (C) Belledonne Communications
+  License: GNU Affero General Public License v3 (AGPLv3)
+  Source: https://gitlab.linphone.org/BC/public/linphone-sdk
+
+The full license text for linphone-sdk is reproduced in the LICENSE file.

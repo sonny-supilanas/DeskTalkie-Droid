@@ -1,0 +1,84 @@
+DESKTALKIE DROID — END USER LICENSE AGREEMENT (EULA)
+
+Last updated: 2026-12-21
+
+IMPORTANT — PLEASE READ CAREFULLY. By downloading, installing, or using the
+"DeskTalkie Droid" software application (the "Software"), you agree to be bound
+by the terms of this End User License Agreement (this "EULA"). If you do not
+agree to these terms, do not install or use the Software.
+
+1. License Grant
+The Software is free and open-source software distributed under the GNU
+Affero General Public License, version 3 (the "AGPLv3"). A copy of the AGPLv3
+is provided in the LICENSE file accompanying the Software. Subject to the
+terms of this EULA and the AGPLv3, you are granted a non-exclusive, personal,
+revocable license to install and use the Software.
+
+2. Source Code and Modification
+The source code of the Software is made available under the terms of the
+AGPLv3. You may copy, modify, and redistribute the Software only in accordance
+with the AGPLv3 and the copyright notices contained therein.
+
+3. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES
+OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND
+NON-INFRINGEMENT. THE AUTHORS AND COPYRIGHT HOLDERS DO NOT WARRANT THAT THE
+SOFTWARE WILL BE UNINTERRUPTED, ERROR-FREE, SECURE, OR COMPATIBLE WITH ANY
+PARTICULAR DEVICE, NETWORK, OR SIP SERVICE. THE ENTIRE RISK AS TO THE QUALITY
+AND PERFORMANCE OF THE SOFTWARE IS WITH YOU.
+
+4. Limitation of Liability
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+AUTHORS, COPYRIGHT HOLDERS, CONTRIBUTORS, OR DISTRIBUTORS OF THE SOFTWARE BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR
+EXEMPLARY DAMAGES (INCLUDING, WITHOUT LIMITATION, LOSS OF DATA, LOSS OF
+PROFITS, LOSS OF BUSINESS, LOSS OF PRIVACY, BUSINESS INTERRUPTION, OR DAMAGES
+FOR PERSONAL INJURY OR DEATH) ARISING OUT OF OR IN CONNECTION WITH THE USE OF,
+OR INABILITY TO USE, THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGES. SOME JURISDICTIONS DO NOT ALLOW CERTAIN LIMITATIONS OF LIABILITY, SO
+THE ABOVE LIMITATIONS MAY NOT APPLY TO YOU TO THAT EXTENT.
+
+5. No Emergency Calling
+THE SOFTWARE IS A GENERAL-PURPOSE SIP SOFTPHONE AND IS NOT A REPLACEMENT FOR
+TRADITIONAL EMERGENCY SERVICES (SUCH AS 911, 112, OR EQUIVALENT). IT MAY NOT
+CONNECT TO EMERGENCY SERVICES AND MAY FAIL TO OPERATE WITHOUT POWER, INTERNET
+ACCESS, OR A PROPERLY CONFIGURED SIP SERVICE. YOU SHOULD NOT RELY ON THE
+SOFTWARE AS YOUR ONLY MEANS OF CONTACTING EMERGENCY SERVICES. THE AUTHORS AND
+COPYRIGHT HOLDERS BEAR NO RESPONSIBILITY FOR ANY FAILURE TO CONTACT EMERGENCY
+SERVICES VIA THE SOFTWARE.
+
+6. Privacy and Data Handling
+The Software routes audio and signalling through the SIP server (PBX) that you
+configure. The authors do not operate that server and do not collect, store,
+or transmit your call content or personal data to the authors or to any third
+party. If you connect to a server or service operated by a third party, that
+party's terms and privacy practices apply to your use of that service.
+
+7. Acceptable Use
+You agree not to use the Software (a) for any unlawful purpose, (b) to
+intercept or record communications in violation of applicable law, or
+(c) in any manner that infringes the rights of any third party.
+
+8. Termination
+This EULA is effective until terminated. It terminates automatically without
+notice if you fail to comply with any of its terms or with the AGPLv3. Upon
+termination, you must cease all use of the Software.
+
+9. No Support
+The Software is provided without any obligation of support, maintenance, or
+updates. Any support is offered at the sole discretion of the authors and is
+not a term of this EULA.
+
+10. Governing Law
+This EULA shall be governed by and construed in accordance with the laws of
+the jurisdiction in which the copyright holder is established, without regard
+to its conflict-of-law provisions. If any provision of this EULA is held to be
+invalid or unenforceable, the remaining provisions shall continue in full
+force and effect.
+
+11. Contact
+For questions regarding this EULA or the Software, contact:
+
+    Sonny Supilanas
+    https://github.com/sonny-supilanas/DeskTalkie-Droid/issues
