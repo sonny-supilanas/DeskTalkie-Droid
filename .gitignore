@@ -1,0 +1,29 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# IDE / editor / tooling state
+/.vscode
+/.kotlin
+/.trae
+
+# Debug captures
+*.logcat
+wireshark*.txt
+*.pcap
+
+# Secrets — never commit (see project_rules.md §3)
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+google-services.json
+.env
+*.pem
